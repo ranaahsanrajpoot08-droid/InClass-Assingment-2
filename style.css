@@ -1,0 +1,18 @@
+.menu {
+  display: flex;
+  flex-wrap: wrap; /* 🔥 LET IT BREATHE */
+  gap: 10px;
+}
+
+.item {
+  flex-basis: 250px; /* Ideal width */
+  flex-grow: 0;
+  flex-shrink: 0;
+  padding: 20px;
+  background: #f4f4f4;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+.heading{
+     text-align: center;
+}
